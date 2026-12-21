@@ -6,7 +6,7 @@
 
 ## 📥 Скачать
 
-[⬇️ Скачать Witch Gunpowder Drop (v1.0.0)](https://github.com/Kurbanou/witch_gunpowder_bp/releases/download/v1.0.0/witch_gunpowder_bp.mcpack)
+[⬇️ Скачать witch_gunpowder_bp.mcpack](https://github.com/Kurbanou/witch_gunpowder_bp/raw/main/dist/witch_gunpowder_bp.mcpack)
 
 ## ✨ Что делает
 
