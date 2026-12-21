@@ -6,7 +6,7 @@
 
 ## 📥 Скачать
 
-[⬇️ Скачать witch_gunpowder_bp.mcpack](https://github.com/Kurbanou/witch_gunpowder_bp/raw/main/dist/witch_gunpowder_bp.mcpack)
+[⬇️ Скачать witch_gunpowder_bp.mcpack](https://github.com/Kurbanou/Witch-Gunpowder-Drop/raw/main/dist/witch_gunpowder_bp.mcpack)
 
 ## ✨ Что делает
 
